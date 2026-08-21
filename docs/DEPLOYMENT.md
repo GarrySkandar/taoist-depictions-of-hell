@@ -1,10 +1,10 @@
-# 部署指南
+# Deployment Guide
 
-本项目执行 `pnpm build` 后会生成 `out/`，其中没有服务器端渲染、数据库或 Node.js 运行时依赖。部署时只发布 `out/` 中的内容。
+`pnpm build` generates `out/`, a static site with no server-side rendering, database, or Node.js runtime requirement. Deploy only the contents of `out/`.
 
-## 发布前检查
+## Prepare a release
 
-在 Windows PowerShell 中：
+In Windows PowerShell:
 
 ```powershell
 copy .env.example .env.local
@@ -13,82 +13,37 @@ pnpm install --frozen-lockfile
 pnpm build
 ```
 
-在 `.env.local` 中填写实际网址。例：
+Set the real public address in `.env.local` before building. For example:
 
 ```dotenv
 NEXT_PUBLIC_SITE_URL=https://example.org
 NEXT_PUBLIC_BASE_PATH=
 ```
 
-构建完成后确认 `out/index.html`、`out/tiles/`、`out/images/`、`out/sitemap.xml` 都存在。不要上传项目根目录的 `node_modules`、`.next` 或源码目录。
+If the site is hosted below a path prefix, set `NEXT_PUBLIC_BASE_PATH` to that prefix, such as `/archive/hell-scroll`. Rebuild whenever either public variable changes.
 
-## GitHub Pages（已内置自动发布）
-
-### 普通项目仓库
-
-1. 在 GitHub 新建公开仓库，例如 `hell-scroll`。
-2. 推送本项目到 `main` 分支。
-3. 打开仓库 **Settings → Pages**，在 **Source** 选择 **GitHub Actions**。
-4. 等待 **Actions → Deploy to GitHub Pages** 成功。
-5. 访问 `https://<用户名>.github.io/hell-scroll/`。
-
-内置工作流会以 Node.js 22、锁定的 pnpm 依赖进行构建，并上传 `out/`。它自动设置：
-
-```dotenv
-NEXT_PUBLIC_SITE_URL=https://<用户名>.github.io/<仓库名>
-NEXT_PUBLIC_BASE_PATH=/<仓库名>
-```
-
-因此 DZI 瓦片和缩略图可从项目页子路径正常加载。GitHub Pages 站点公开可访问；在公开前务必核查 [ASSET-NOTICE.md](../ASSET-NOTICE.md) 中的素材权利要求。
-
-### 用户或组织根站点
-
-若仓库名为 `<用户名>.github.io`，站点没有仓库子路径。编辑 `.github/workflows/deploy-pages.yml` 的 `env`：
-
-```yaml
-NEXT_PUBLIC_SITE_URL: https://<用户名>.github.io
-NEXT_PUBLIC_BASE_PATH: ""
-```
-
-提交到 `main` 后重新发布。
-
-### 自定义域名
-
-先在 GitHub Pages 设置中绑定并验证域名，然后将工作流中的环境变量改为：
-
-```yaml
-NEXT_PUBLIC_SITE_URL: https://scroll.example.org
-NEXT_PUBLIC_BASE_PATH: ""
-```
-
-不要只添加 `CNAME` 文件；域名仍必须在 GitHub Pages 设置中完成绑定与验证。更新域名后重新推送以生成正确的 canonical、Open Graph 与 sitemap 地址。
+After the build, verify that `out/index.html`, `out/tiles/`, `out/images/`, `out/robots.txt`, and `out/sitemap.xml` exist. Do not publish the project root, `node_modules`, `.next`, or source-only files.
 
 ## Windows IIS
 
-1. 在开发机运行 `build-static.bat`，获得 `out/`。
-2. 安装并启用 Windows 的 **Internet Information Services (IIS)** 与“静态内容”。
-3. 在 IIS 管理器新增网站，物理路径设为 `out`，配置所需端口、主机名与 HTTPS 证书。
-4. 确认 `out/web.config` 随构建产物一起部署；它会映射 `.dzi` 为 `application/xml`、`.webp` 为 `image/webp`。
-5. 用浏览器依次访问 `/`、`/tiles/01.dzi`、`/robots.txt`、`/sitemap.xml`。其中 `.dzi` 应返回 XML，而不是下载或 404。
+1. Run `build-static.bat` on the build machine to create `out/`.
+2. Install and enable Windows **Internet Information Services (IIS)** with the **Static Content** feature.
+3. In IIS Manager, create a website whose physical path is `out/`; configure the intended port, host name, HTTPS certificate, and access controls.
+4. Keep `out/web.config` with the deployed files. It maps `.dzi` to `application/xml` and `.webp` to `image/webp`.
+5. In a browser, test `/`, `/tiles/01.dzi`, `/robots.txt`, and `/sitemap.xml`. The `.dzi` URL should return XML rather than a download prompt or 404 error.
 
-若只更新内容，先在新的本地目录构建并测试，再将 `out` 的内容发布到 IIS 站点目录。不要在生产目录中运行 `pnpm install`。
+For updates, build and test in a new local release directory first, then publish the completed `out/` contents to the IIS site. Do not run `pnpm install` in the production web root.
 
-## 常见问题
+## Troubleshooting
 
-### GitHub Pages 首页正常但画卷空白
+### The scroll is blank or image sections do not load
 
-通常是仓库子路径未传给构建。检查工作流是否保留：
+Confirm that the entire `out/tiles/` directory was published and that the static server permits `.dzi` and `.webp` files. On IIS, verify that `web.config` is present and Static Content is enabled.
 
-```yaml
-NEXT_PUBLIC_BASE_PATH: /${{ github.event.repository.name }}
-```
+### A DZI file downloads or returns 404
 
-并确认页面网址确实是 `https://<用户名>.github.io/<仓库名>/`，而不是漏掉仓库名的根网址。
+Ensure `out/web.config` was deployed. If your IIS policy overrides it, add a MIME mapping for `.dzi` to `application/xml` in IIS.
 
-### IIS 上 DZI 返回 404 或下载文件
+### Sharing, canonical URLs, or the sitemap use an old address
 
-检查部署目录中是否包含 `web.config`，并确认 IIS 已安装“静态内容”功能。必要时在 IIS 的 MIME Types 中手工添加 `.dzi` → `application/xml`。
-
-### 分享、canonical 或 sitemap 仍是旧网址
-
-`NEXT_PUBLIC_SITE_URL` 是构建期变量。修改后需要重新运行 `pnpm build` 并部署新的 `out/`。
+`NEXT_PUBLIC_SITE_URL` is compiled into the static output. Update `.env.local`, run `pnpm build`, and deploy the new `out/` files.

@@ -1,7 +1,7 @@
-# 作品与素材权利说明
+# Artwork and Asset Notice
 
-`LICENSE` 仅适用于本仓库的程序代码与文档，不自动覆盖画作图像、切片、缩略图、OCR 文本、题签、人物姓名或其他文化资料。
+The [MIT License](LICENSE) applies only to this repository's software code and documentation. It does not automatically cover the artwork images, Deep Zoom tiles, previews, OCR text, inscriptions, personal names, or other cultural materials.
 
-本仓库所示《地狱变相图》及相关素材的权利状态应由发布者在公开仓库、镜像、二次发布或商用前自行确认，并保留必要的署名、授权链和使用限制。任何 fork 均不因代码采用 MIT 而自动获得原作或素材的再授权。
+Before publishing this repository, creating a mirror, redistributing it, or using it commercially, the publisher must independently confirm the rights status of *Taoist Depictions of Hell* and all related assets. Preserve any required attribution, license chain, and use restrictions. A fork does not receive a new license for the original artwork or materials merely because the code is released under MIT.
 
-如您拥有全部素材的开放授权，可将本文件替换为对应的 CC 或自定义素材许可证；如无明确授权，建议只发布代码并移除 `public/tiles` 与 `public/images`。
+If you hold an explicit open license for every included asset, you may replace this notice with the applicable Creative Commons or custom asset license. Without clear permission, publish code only and remove `public/tiles` and `public/images` before making a public release.
