@@ -1,0 +1,51 @@
+[
+  {
+    "left": "08",
+    "right": "07",
+    "trimRight": 6,
+    "overlapPx": 1,
+    "reason": "裁去右侧扫描白边"
+  },
+  {
+    "left": "07",
+    "right": "06",
+    "trimRight": 140,
+    "overlapPx": 1,
+    "reason": "裁去相邻画面重复段"
+  },
+  {
+    "left": "06",
+    "right": "05",
+    "trimRight": 70,
+    "overlapPx": 1,
+    "reason": "裁去4像素扫描白边与67像素相邻画面重复段"
+  },
+  {
+    "left": "05",
+    "right": "04",
+    "trimRight": 106,
+    "overlapPx": 1,
+    "reason": "裁去相邻画面重复段"
+  },
+  {
+    "left": "04",
+    "right": "03",
+    "trimRight": 65,
+    "overlapPx": 1,
+    "reason": "裁去相邻画面重复段"
+  },
+  {
+    "left": "03",
+    "right": "02",
+    "trimRight": 7,
+    "overlapPx": 1,
+    "reason": "裁去右侧扫描白边"
+  },
+  {
+    "left": "02",
+    "right": "01",
+    "trimRight": 16,
+    "overlapPx": 1,
+    "reason": "以17像素有效覆盖闭合画面间隙"
+  }
+]

@@ -1,0 +1,82 @@
+[
+  {
+    "id": "08",
+    "source": "框-8 副本.JPG",
+    "tileSource": "/tiles/08.dzi",
+    "preview": "/images/preview/08.webp",
+    "width": 11359,
+    "height": 1440,
+    "sourceHeight": 1730,
+    "offsetX": 0.0
+  },
+  {
+    "id": "07",
+    "source": "框-7 副本.JPG",
+    "tileSource": "/tiles/07.dzi",
+    "preview": "/images/preview/07.webp",
+    "width": 16870,
+    "height": 1440,
+    "sourceHeight": 1730,
+    "offsetX": 7.888194
+  },
+  {
+    "id": "06",
+    "source": "框-6 副本.JPG",
+    "tileSource": "/tiles/06.dzi",
+    "preview": "/images/preview/06.webp",
+    "width": 16870,
+    "height": 1440,
+    "sourceHeight": 1730,
+    "offsetX": 19.603472
+  },
+  {
+    "id": "05",
+    "source": "框-5 副本.JPG",
+    "tileSource": "/tiles/05.dzi",
+    "preview": "/images/preview/05.webp",
+    "width": 16870,
+    "height": 1440,
+    "sourceHeight": 1730,
+    "offsetX": 31.31875
+  },
+  {
+    "id": "04",
+    "source": "框-4 副本.JPG",
+    "tileSource": "/tiles/04.dzi",
+    "preview": "/images/preview/04.webp",
+    "width": 16870,
+    "height": 1440,
+    "sourceHeight": 1730,
+    "offsetX": 43.034028
+  },
+  {
+    "id": "03",
+    "source": "框-3 副本.JPG",
+    "tileSource": "/tiles/03.dzi",
+    "preview": "/images/preview/03.webp",
+    "width": 16870,
+    "height": 1440,
+    "sourceHeight": 1730,
+    "offsetX": 54.749306
+  },
+  {
+    "id": "02",
+    "source": "框-2 副本.JPG",
+    "tileSource": "/tiles/02.dzi",
+    "preview": "/images/preview/02.webp",
+    "width": 16870,
+    "height": 1440,
+    "sourceHeight": 1730,
+    "offsetX": 66.464583
+  },
+  {
+    "id": "01",
+    "source": "框-1 副本副本.jpg",
+    "tileSource": "/tiles/01.dzi",
+    "preview": "/images/preview/01.webp",
+    "width": 16870,
+    "height": 1440,
+    "sourceHeight": 1730,
+    "offsetX": 78.179861
+  }
+]

@@ -1,0 +1,24 @@
+[
+  {
+    "id": "qing-guang-wang",
+    "section": "court-01",
+    "number": 7,
+    "title": "第一殿 秦广王",
+    "image": "01",
+    "region": { "x": 0.31, "y": 0.08, "w": 0.10, "h": 0.32 },
+    "originalText": "",
+    "description": "第一殿秦广王审察亡魂生前善恶，判定其后续所往。",
+    "keywords": ["秦广王", "第一殿", "十殿阎王", "审判"]
+  },
+  {
+    "id": "nie-jing-tai",
+    "section": "court-01",
+    "number": 8,
+    "title": "孽镜台",
+    "image": "01",
+    "region": { "x": 0.52, "y": 0.12, "w": 0.09, "h": 0.28 },
+    "originalText": "",
+    "description": "亡魂于孽镜台前照见一生善恶。此处为第一版测试注释，后续可据原图说明校订。",
+    "keywords": ["孽镜台", "秦广王", "因果"]
+  }
+]

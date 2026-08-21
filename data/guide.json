@@ -1,0 +1,190 @@
+[
+  {
+    "id": "introduction",
+    "title": "导言",
+    "image": "01",
+    "x": 0.970495,
+    "items": [
+      { "id": "pure-land-welcome", "title": "阿弥陀佛与诸圣众，接引往生极乐世界", "image": "01", "x": 0.77536 },
+      { "id": "ten-virtues", "title": "勤修十善得生天", "image": "01", "x": 0.697158 },
+      { "id": "five-precepts", "title": "依凭五戒得人身", "image": "01", "x": 0.607855 }
+    ]
+  },
+  {
+    "id": "ten-evils",
+    "title": "造作十恶，魂归地府",
+    "image": "01",
+    "x": 0.513618,
+    "items": [
+      { "id": "too-late-to-repent", "title": "悔之晚矣，无常判官来算账", "image": "01", "x": 0.425301 },
+      { "id": "karma-manifested", "title": "鬼王夜叉全是业力所变现", "image": "01", "x": 0.290606 }
+    ]
+  },
+  {
+    "id": "court-01",
+    "title": "第一殿 秦广王",
+    "image": "01",
+    "x": 0.200069,
+    "items": [
+      { "id": "nie-jing-tai", "title": "孽镜台前无好人，狡猾奸诈难遁形", "image": "01", "x": 0.115206 },
+      { "id": "filial-piety", "title": "百善孝为先，自杀罪最重", "image": "01", "x": 0.043172 },
+      { "id": "lost-conscience", "title": "天下之乱，始于失去良知良能", "image": "02", "x": 0.938178 },
+      { "id": "all-trades", "title": "各行各业不能各安其道，造无量业", "image": "02", "x": 0.854796 },
+      { "id": "study-the-way", "title": "学不安道，愧对圣贤", "image": "02", "x": 0.773387 },
+      { "id": "oil-scheme", "title": "巧谋油水千缸满，辜负人间一片诚", "image": "02", "x": 0.698638 },
+      { "id": "black-heart", "title": "青灯如豆千斤油，难照黑心无道人", "image": "02", "x": 0.630181 },
+      { "id": "sent-to-hell", "title": "罪人依造作罪业，押赴各狱受报消业", "image": "02", "x": 0.595027 },
+      { "id": "embracing-pillar", "title": "抱柱狱", "image": "02", "x": 0.571837 },
+      { "id": "fire-bed", "title": "火床狱", "image": "02", "x": 0.526692 }
+    ]
+  },
+  {
+    "id": "court-02",
+    "title": "第二殿 楚江王",
+    "image": "02",
+    "x": 0.484261,
+    "items": [
+      { "id": "cut-abdomen", "title": "截腹狱", "image": "02", "x": 0.383856 },
+      { "id": "sword-leaves", "title": "剑叶狱", "image": "02", "x": 0.297267 },
+      { "id": "tongue-plough", "title": "拔舌犁地狱", "image": "02", "x": 0.243487 },
+      { "id": "whipping", "title": "鞭挞狱", "image": "02", "x": 0.167012 },
+      { "id": "dismemberment", "title": "斫截狱", "image": "02", "x": 0.089057 },
+      { "id": "ice", "title": "寒冰地狱", "image": "02", "x": 0.038731 },
+      { "id": "hungry-ghost", "title": "饿鬼狱", "image": "03", "x": 0.878972 },
+      { "id": "pus-and-blood", "title": "脓血地狱", "image": "03", "x": 0.781528 },
+      { "id": "filth-and-mud", "title": "粪尿泥地狱", "image": "03", "x": 0.71862 }
+    ]
+  },
+  {
+    "id": "court-03",
+    "title": "第三殿 宋帝王",
+    "image": "03",
+    "x": 0.583925,
+    "items": [
+      { "id": "pounding", "title": "捣舂狱", "image": "03", "x": 0.508684 },
+      { "id": "eye-gouging", "title": "挖眼狱", "image": "03", "x": 0.459838 },
+      { "id": "hanging-upside-down", "title": "倒吊狱", "image": "03", "x": 0.407539 },
+      { "id": "cut-feet", "title": "刖足狱", "image": "03", "x": 0.321443 },
+      { "id": "blood-sucking", "title": "吸血狱", "image": "03", "x": 0.241637 },
+      { "id": "maggots", "title": "蛆蛀狱", "image": "03", "x": 0.195629 },
+      { "id": "rib-piercing", "title": "穿肋狱", "image": "03", "x": 0.165038 },
+      { "id": "tendon-pulling", "title": "抽筋狱", "image": "03", "x": 0.125567 }
+    ]
+  },
+  {
+    "id": "court-04",
+    "title": "第四殿 五官王",
+    "image": "03",
+    "x": 0.085603,
+    "items": [
+      { "id": "waist-cutting", "title": "腰斩狱", "image": "03", "x": 0.036511 },
+      { "id": "tongue-pulling", "title": "拔舌狱", "image": "04", "x": 0.992945 },
+      { "id": "boiling-soup", "title": "沸汤狱", "image": "04", "x": 0.953967 },
+      { "id": "skin-peeling", "title": "剥皮狱", "image": "04", "x": 0.908822 },
+      { "id": "fire-wheel", "title": "火轮车崩地狱", "image": "04", "x": 0.876505 },
+      { "id": "sword-tree", "title": "剑树狱", "image": "04", "x": 0.827413 },
+      { "id": "eye-shooting", "title": "射眼狱", "image": "04", "x": 0.748964 },
+      { "id": "knee-striking", "title": "击膝狱", "image": "04", "x": 0.677176 }
+    ]
+  },
+  {
+    "id": "court-05",
+    "title": "第五殿 阎罗王",
+    "image": "04",
+    "x": 0.647696,
+    "items": [
+      { "id": "homesick-terrace", "title": "望乡台上八千里，尽是执迷不悟人", "image": "04", "x": 0.498816 },
+      { "id": "gut-and-heart", "title": "抽肠割心狱", "image": "04", "x": 0.425301 },
+      { "id": "knife-mountain", "title": "刀山狱", "image": "04", "x": 0.35672 },
+      { "id": "flying-knives", "title": "飞刀火石狱", "image": "04", "x": 0.256562 }
+    ]
+  },
+  {
+    "id": "court-06",
+    "title": "第六殿 卞城王",
+    "image": "04",
+    "x": 0.152704,
+    "items": [
+      { "id": "nail-throat", "title": "钉喉狱", "image": "04", "x": 0.106572 },
+      { "id": "mortar", "title": "碓捣狱", "image": "04", "x": 0.064141 },
+      { "id": "grinding", "title": "磨摧地狱（又名铁磨狱）", "image": "04", "x": 0.030097 },
+      { "id": "beheading", "title": "斫头狱", "image": "05", "x": 0.976909 },
+      { "id": "tiger-bite", "title": "虎咬狱", "image": "05", "x": 0.924117 },
+      { "id": "fire-ox", "title": "火牛地狱", "image": "05", "x": 0.871324 },
+      { "id": "kidney-eating", "title": "啖肾狱", "image": "05", "x": 0.831606 }
+    ]
+  },
+  {
+    "id": "court-07",
+    "title": "第七殿 泰山王",
+    "image": "05",
+    "x": 0.787448,
+    "items": [
+      { "id": "pierce-cheeks", "title": "拔舌穿腮狱", "image": "05", "x": 0.726638 },
+      { "id": "stone-on-body", "title": "顶石蹲身狱", "image": "05", "x": 0.68803 },
+      { "id": "dogs-and-wolves", "title": "狗嚎狼咬狱", "image": "05", "x": 0.646586 },
+      { "id": "oil-cauldron", "title": "油釜狱", "image": "05", "x": 0.577758 },
+      { "id": "weighing", "title": "磅秤狱", "image": "05", "x": 0.532366 },
+      { "id": "iron-pellets", "title": "铁丸狱", "image": "05", "x": 0.493389 }
+    ]
+  },
+  {
+    "id": "court-08",
+    "title": "第八殿 都市王",
+    "image": "05",
+    "x": 0.446023,
+    "items": [
+      { "id": "burning-marrow", "title": "灸髓狱", "image": "05", "x": 0.391997 },
+      { "id": "nail-board", "title": "钉板狱（又名钢叉狱）", "image": "05", "x": 0.32835 },
+      { "id": "sawing", "title": "锯斫狱", "image": "05", "x": 0.307134 },
+      { "id": "iron-snake", "title": "铁蛇地狱", "image": "05", "x": 0.276298 },
+      { "id": "molten-iron", "title": "铁汁地狱", "image": "05", "x": 0.235346 },
+      { "id": "fire-dog", "title": "火狗地狱", "image": "05", "x": 0.208703 }
+    ]
+  },
+  {
+    "id": "court-09",
+    "title": "第九殿 平等王",
+    "image": "05",
+    "x": 0.178853,
+    "items": [
+      { "id": "bees-and-scorpions", "title": "蜂蝎狱", "image": "05", "x": 0.113233 },
+      { "id": "venomous-snakes", "title": "毒蛇狱", "image": "05", "x": 0.039471 },
+      { "id": "brain-extraction", "title": "夹顶取脑狱", "image": "06", "x": 0.934725 },
+      { "id": "stone-peaks", "title": "钉石立峰狱（又名蹲峰狱）", "image": "06", "x": 0.907588 },
+      { "id": "crow-eating", "title": "鸦食狱", "image": "06", "x": 0.883659 },
+      { "id": "needle-rain", "title": "针雨狱", "image": "06", "x": 0.83506 }
+    ]
+  },
+  {
+    "id": "court-10",
+    "title": "第十殿 转轮大王",
+    "image": "06",
+    "x": 0.729845,
+    "items": [
+      { "id": "good-deeds", "title": "布施行善积功德，因果丝毫终不爽", "image": "06", "x": 0.587132 },
+      { "id": "all-walks", "title": "渔樵耕读、士农工商，各有因缘福报", "image": "06", "x": 0.515714 },
+      { "id": "naihe-bridge", "title": "奈何桥上奈何人，奈何桥下不了生", "image": "06", "x": 0.444296 },
+      { "id": "report-to-court", "title": "持经造业，先押孟亭报到", "image": "06", "x": 0.282218 },
+      { "id": "forgetfulness-soup", "title": "饮过醧忘汤，步上轮回路", "image": "06", "x": 0.213884 },
+      { "id": "human-and-dharma", "title": "人身难得，佛法难闻", "image": "06", "x": 0.177867 },
+      { "id": "rebirth-forms", "title": "堕落簿上尽是胎卵湿化多，人身少", "image": "06", "x": 0.081162 },
+      { "id": "rebirth", "title": "鬼王挥柳枝，众魂投生去", "image": "06", "x": 0.028863 },
+      { "id": "karma-self-made", "title": "朝日曈曈、乾坤朗朗，善恶因果乃人自招", "image": "07", "x": 0.968028 }
+    ]
+  },
+  {
+    "id": "dream",
+    "title": "梦境",
+    "image": "07",
+    "x": 0.842091,
+    "items": []
+  },
+  {
+    "id": "remember-teacher",
+    "title": "缘川道影师恩",
+    "image": "08",
+    "x": 0.824417,
+    "items": []
+  }
+]

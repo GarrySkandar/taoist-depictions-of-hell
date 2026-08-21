@@ -1,0 +1,14 @@
+[
+  { "id": "preface", "title": "卷首", "progress": 0.015 },
+  { "id": "court-01", "title": "第一殿 秦广王", "progress": 0.10 },
+  { "id": "court-02", "title": "第二殿 楚江王", "progress": 0.19 },
+  { "id": "court-03", "title": "第三殿 宋帝王", "progress": 0.28 },
+  { "id": "court-04", "title": "第四殿 五官王", "progress": 0.37 },
+  { "id": "court-05", "title": "第五殿 阎罗王", "progress": 0.46 },
+  { "id": "court-06", "title": "第六殿 卞城王", "progress": 0.55 },
+  { "id": "court-07", "title": "第七殿 泰山王", "progress": 0.64 },
+  { "id": "court-08", "title": "第八殿 都市王", "progress": 0.73 },
+  { "id": "court-09", "title": "第九殿 平等王", "progress": 0.82 },
+  { "id": "court-10", "title": "第十殿 转轮王", "progress": 0.91 },
+  { "id": "reincarnation", "title": "六道轮回", "progress": 0.985 }
+]

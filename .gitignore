@@ -1,0 +1,15 @@
+node_modules/
+.next/
+out/
+*.tsbuildinfo
+.env
+.env.local
+.playwright-cli/
+
+# Archival masters remain in the original diyubianxiangtu project.
+/框-*.jpg
+/框-*.JPG
+
+# The V01 web build uses HTML annotations instead of note-image pyramids.
+/public/tiles/*-notes.dzi
+/public/tiles/*-notes_files/
