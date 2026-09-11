@@ -1,5 +1,7 @@
 # 地狱变相图
 
+**在线浏览：** [diyubianxiangtu.xizhoutemple.com](https://diyubianxiangtu.xizhoutemple.com/)
+
 [English README](README.md)
 
 这是《地狱变相图》（*Taoist Depictions of Hell*）的静态高清数字长卷浏览器，使用 Next.js、TypeScript 与 OpenSeadragon 制作。八段 Deep Zoom 画面按需加载，图说以可隐藏、可展开的透明 HTML 注释呈现。

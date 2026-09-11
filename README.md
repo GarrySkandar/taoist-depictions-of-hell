@@ -1,5 +1,7 @@
 # Taoist Depictions of Hell
 
+**Live website:** [diyubianxiangtu.xizhoutemple.com](https://diyubianxiangtu.xizhoutemple.com/)
+
 [中文说明](README.zh-CN.md)
 
 A static, high-resolution digital handscroll viewer for *Taoist Depictions of Hell* (地狱变相图). Built with Next.js, TypeScript, and OpenSeadragon, it loads eight Deep Zoom image sections on demand and presents the accompanying captions as optional, transparent HTML annotations.
